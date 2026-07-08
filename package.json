@@ -21,7 +21,7 @@
     "@loaders.gl/obj": "^4.3.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.6",
     "@biomejs/biome": "^1.9.4",
     "@types/react": "~18.3.12",
     "@webgpu/types": "^0.1.54",
